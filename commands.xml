@@ -55,6 +55,7 @@
     <link>https://c.tenor.com/XwOxT1ZCucwAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/JzUKaFkMqV0AAAAd/tenor.gif</link>
     <link>https://c.tenor.com/QDNTqOInK5MAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/rm2Hj_qOdLoAAAAd/tenor.gif</link>
   </command>
 
   <command name="eat" verb="eats" description="Eat someone">
@@ -93,11 +94,16 @@
     <link>https://c.tenor.com/83hLkS-qdRkAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/6tx8VHkx9W0AAAAd/tenor.gif</link>
     <link>https://c.tenor.com/-VibH3L0k4sAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/ZK1ctlF_k3IAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/Eqj8RByBL-YAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/r9s4OMCuEg8AAAAd/tenor.gif</link>
   </command>
 
   <command name="kabedon" verb="kabedons" description="Push someone to a wall">
     <link>https://c.tenor.com/-NeEKVOv8lYAAAAC/tenor.gif</link>
     <link>https://c.tenor.com/iTlr4U1-bGAAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/GrjEcCw29hYAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/M-88YxrOyJ8AAAAd/tenor.gif</link>
   </command>
   
   <command name="kiss" verb="kisses" description="Kiss someone">
@@ -126,6 +132,16 @@
     <link>https://c.tenor.com/Zr86O9xJF3QAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/pIM_09Tj5jIAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/lC0fp0DhQmcAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/yQij1WWOLtkAAAAd/tenor.gif</link>
+  </command>
+  
+  <command name="lick" verb="licks" description="Lick someone">
+    <link>https://c.tenor.com/0LMxPQdFBKAAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/fuFdNKGpi9cAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/vcY_5qoLXeYAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/Jel-MDAH0ucAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/hKiazAkmm8UAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/J-CSfy1o6fEAAAAd/tenor.gif</link>
   </command>
   
   <command name="love" verb="loves" description="Send your love to someone">
@@ -140,6 +156,7 @@
     <link>https://c.tenor.com/3Rkmw71eCbwAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/G2d6Fi9Qe0IAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/P31s6IKb0nkAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/edlk5t6FE8EAAAAd/tenor.gif</link>
   </command>
   
   <command name="pat" verb="pats" description="Pat someone's head">
@@ -155,6 +172,7 @@
     <link>https://c.tenor.com/U6PLuwKLRskAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/1qXvSA5D7NMAAAAd/tenor.gif</link>
     <link>https://media.tenor.com/OzWLV8QhNVwAAAAj/chibi-chika.gif</link>
+    <link>https://c.tenor.com/aeZTxXlgVmQAAAAd/tenor.gif</link>
   </command>
 
   <command name="propose" verb="proposes to" description="Propose to someone">
@@ -206,6 +224,10 @@
     <link>https://c.tenor.com/vY546VjQvgEAAAAd/tenor.gif</link>
   </command>
   
+  <command name="stomp" verb="stomps on" description="Stomp on someone">
+    <link>https://c.tenor.com/zvIh79DchJ8AAAAd/tenor.gif</link>
+  </command>
+  
   <command name="throw" verb="throws" description="Throw someone">
     <link>https://c.tenor.com/8ICs2gFRXaAAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/TA4qfKqcvoEAAAAd/tenor.gif</link>
@@ -218,8 +240,24 @@
     <link>https://c.tenor.com/LTtlQgsvSsUAAAAd/tenor.gif</link>
   </command>
   
+  <command name="tomato" verb="tomatoes" description="Throw tomatoes at someone">
+    <link>https://c.tenor.com/96UZ9wMhbukAAAAd/tenor.gif</link>
+  </command>
   <!-- Solo commands: no @user, reply is "@invoker <verb>" -->
 
+  <command name="cook" verb="is cooking. Prepare to be amazed!" description="cook" solo="true">
+    <link>https://c.tenor.com/0erDhSgAXi8AAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/H4p41H5setIAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/iZ5gG0RZWrQAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/JCp4uMqUI9oAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/eie4V8-8TqcAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/bNluel7XiRMAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/9eGI-Pqnk4cAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/vOxsgzfjzSgAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/ZbR-7b1dY00AAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/9IuIS4tiMwAAAAAd/tenor.gif</link>
+  </command>
+  
   <command name="cry" verb="is crying" description="Big Sad :(" solo="true">
     <link>https://c.tenor.com/jXkoiWHB6BEAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/hRwOkfa1JpsAAAAd/tenor.gif</link>
@@ -229,8 +267,17 @@
     <link>https://c.tenor.com/hUV3lOmUT64AAAAd/tenor.gif</link>
     <link>https://c.tenor.com/P8gp9AJ7_RUAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/7PG5PCmUz_QAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/5D4iUrUiEsEAAAAd/tenor.gif</link>
   </command>
 
+  <command name="hide" verb="hides away" description="No one can see you with this" solo="true">
+    <link>https://c.tenor.com/KB_aD8qXGlQAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/sXv8LmKckugAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/oG5fnlgNih4AAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/gBmX8hN06lgAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/CKr9Et18wacAAAAd/tenor.gif</link>
+  </command>
+  
   <command name="meow" verb="meows" description=":3" solo="true">
     <link>https://c.tenor.com/UhfuOCq5gy4AAAAd/tenor.gif</link>
     <link>https://c.tenor.com/CuXFvPNjHp0AAAAd/tenor.gif</link>
@@ -252,6 +299,7 @@
     <link>https://c.tenor.com/eKNmNbGFJcgAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/d9AcU5UmEdoAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/UDBZFppJqk8AAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/xw29dc0R42UAAAAd/tenor.gif</link>
   </command>
   
 </commands>
