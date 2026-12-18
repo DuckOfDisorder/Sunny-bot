@@ -246,6 +246,16 @@
   <!-- Solo commands: no @user, reply is "@invoker <verb>" -->
 
   <command name="cook" verb="is cooking. Prepare to be amazed!" description="cook" solo="true">
+    <link>https://c.tenor.com/0erDhSgAXi8AAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/H4p41H5setIAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/iZ5gG0RZWrQAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/JCp4uMqUI9oAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/eie4V8-8TqcAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/bNluel7XiRMAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/9eGI-Pqnk4cAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/vOxsgzfjzSgAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/ZbR-7b1dY00AAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/9IuIS4tiMwAAAAAd/tenor.gif</link>
     <link>https://files.catbox.moe/ugvhwt.gif</link>
   </command>
   
