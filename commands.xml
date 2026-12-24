@@ -8,7 +8,15 @@
   Links should be image/GIF URLs to show in the embed.
 -->
 <commands>
-
+  <command name="attack" verb="attacks" description="attack someone">
+    <link>https://c.tenor.com/5AsLKQTjbJ4AAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/GuML2yHT58kAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/JLhdvqebGGYAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/mr2ppAEU-ocAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/FfNf8OyxYMAAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/9T5O-E_G3hwAAAAd/tenor.gif</link>
+  </command>
+  
   <command name="beg" verb="begs" description="begs someone">
     <link>https://static2.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/67/f2/mOuoXpLa8HdhfVe.gif</link>
     <link>https://c.tenor.com/vg62jPkgAhoAAAAd/tenor.gif</link>
@@ -35,11 +43,13 @@
     <link>https://c.tenor.com/TShlH43KfcUAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/IQP3PfkchuoAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/1amwwLK6gxgAAAAd/tenor.gif</link>
-    <link>https://c.tenor.com/5AsLKQTjbJ4AAAAd/tenor.gif</link>
     <link>https://c.tenor.com/NhkOdARSshIAAAAd/tenor.gif</link>
     <link>https://media.tenor.com/GnafzH7LqWsAAAAj/rina-bonk-love-live.gif</link>
     <link>https://c.tenor.com/IQP3PfkchuoAAAAd/tenor.gif</link>
     <link>https://c.tenor.com/qmodpuI0UukAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/1T5bgBYtMgUAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/iDdGxlZZfGoAAAAd/tenor.gif</link>
+    <link>https://c.tenor.com/_SJ3bXYzUWkAAAAd/tenor.gif</link>
   </command>
 
   <command name="boop" verb="boops" description="Boop someone">
